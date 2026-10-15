@@ -4,73 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Audio Visualizer</title>
-    <style>
-        body {
-            margin: 0;
-            overflow: hidden;
-            background: #000;
-        }
-
-        canvas {
-            display: block;
-            width: 100vw;
-            height: 100vh;
-        }
-
-        .controls {
-            position: fixed;
-            top: 50%;
-            left: 50%;
-            display: grid;
-            gap: 12px;
-            justify-items: center;
-            padding: 18px 22px;
-            transform: translate(-50%, -50%);
-            color: #fff;
-            font: 15px Arial, sans-serif;
-            text-align: center;
-            background: rgba(0, 0, 0, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.35);
-            border-radius: 10px;
-        }
-
-        .upload-label {
-            padding: 10px 16px;
-            color: #000;
-            font-weight: bold;
-            background: #fff;
-            border-radius: 6px;
-            cursor: pointer;
-        }
-
-        .upload-label input {
-            display: none;
-        }
-
-        .color-label {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .color-label input {
-            width: 42px;
-            height: 28px;
-            padding: 0;
-            border: 0;
-            background: transparent;
-            cursor: pointer;
-        }
-
-        #audioName {
-            max-width: 240px;
-            margin: 0;
-            overflow: hidden;
-            color: rgba(255, 255, 255, 0.75);
-            text-overflow: ellipsis;
-            white-space: nowrap;
-        }
-    </style>
+    <style>body{margin:0;overflow:hidden;background:#000}canvas{display:block;width:100vw;height:100vh}.controls{position:fixed;top:50%;left:50%;display:grid;gap:12px;justify-items:center;padding:18px 22px;transform:translate(-50%,-50%);color:#fff;font:15px Arial,sans-serif;text-align:center;background:rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.35);border-radius:10px}.upload-label{padding:10px 16px;color:#000;font-weight:700;background:#fff;border-radius:6px;cursor:pointer}.upload-label input{display:none}.color-label{display:flex;align-items:center;gap:8px}.color-label input{width:42px;height:28px;padding:0;border:0;background:transparent;cursor:pointer}#audioName{max-width:240px;margin:0;overflow:hidden;color:rgba(255,255,255,.75);text-overflow:ellipsis;white-space:nowrap}</style>
 </head>
 <body>
     <canvas id="visualizer" width="800" height="600"></canvas>
